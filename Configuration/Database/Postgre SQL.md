@@ -1,1 +1,1 @@
-## Postgre SQL
+## <a href="https://github.com/OS-SM/OpenSource-ServerManager/wiki/Database">Database Settings</a> ⬛ Postgre SQL
