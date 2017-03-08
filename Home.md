@@ -12,7 +12,7 @@ OS-SM (OpenSource-ServerManager) is an excellent tool to manage game-servers on 
 <a name="features" />
 ## Special Features
 
-<img src="https://github.com/OS-SM/OpenSource-ServerManager/wiki/Assets/feature.svg" align="left" style="width: 200px; margin: 0 30px 0 0;">
+<img src="https://github.com/OS-SM/OpenSource-ServerManager/wiki/Assets/feature.png" align="left">
 
 * Supports most recent game-servers over `RCON Protocol`
  * Counter-Strike: Source
