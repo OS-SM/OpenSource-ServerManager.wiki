@@ -1,3 +1,4 @@
+<img src="https://github.com/OS-SM/OpenSource-ServerManager/wiki/Assets/server.png" align="right">
 1. <a href="#what">What is OS-SM?</a>
 1. <a href="#features">Special Features</a>
 
